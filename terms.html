@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms &amp; Privacy — Gymcord</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0A0E14;
+    --surface:#1A1F2E;
+    --surface-2:#212736;
+    --border:#2A3142;
+    --text:#FFFFFF;
+    --text-secondary:#A0AEC0;
+    --text-tertiary:#6B7280;
+    --accent:#00D9FF;
+    --accent-dark:#00ACC1;
+    --accent-purple:#8B5CF6;
+    --success:#10B981;
+    --warning:#F59E0B;
+    --error:#EF4444;
+    --radius-sm:8px;
+    --radius-lg:20px;
+  }
+  :root[data-theme="light"]{
+    --bg:#F8F9FA;
+    --surface:#FFFFFF;
+    --surface-2:#F3F4F6;
+    --border:#E5E7EB;
+    --text:#1F2937;
+    --text-secondary:#6B7280;
+    --text-tertiary:#9CA3AF;
+    --accent:#00ACC1;
+    --accent-dark:#0891B2;
+    --accent-purple:#8B5CF6;
+    --success:#10B981;
+    --warning:#F59E0B;
+    --error:#EF4444;
+  }
+  *{box-sizing:border-box;}
+  button{font-family:inherit;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:"M PLUS 1p",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6;
+    transition:background-color .2s ease,color .2s ease;
+  }
+  a{color:var(--accent);}
+
+  .hero{
+    background:linear-gradient(100deg,#c026d3 0%,#8b5cf6 35%,#64748b 55%,#22c55e 100%);
+    padding:28px 24px;
+  }
+  .hero-inner{
+    max-width:800px;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    gap:14px;
+  }
+  .theme-toggle{
+    margin-left:auto;
+    width:44px;height:44px;
+    border-radius:12px;
+    background:rgba(10,14,20,0.55);
+    border:1px solid rgba(255,255,255,0.25);
+    display:flex;align-items:center;justify-content:center;
+    font-size:20px;
+    cursor:pointer;
+    flex-shrink:0;
+    transition:background-color .2s ease,transform .1s ease;
+  }
+  .theme-toggle:hover{background:rgba(10,14,20,0.75);}
+  .theme-toggle:active{transform:scale(0.94);}
+  .hero h1{
+    margin:0;
+    font-size:22px;
+    letter-spacing:.2px;
+    color:#fff;
+    text-shadow:0 1px 4px rgba(0,0,0,.35);
+  }
+  .hero p{
+    margin:2px 0 0;
+    color:rgba(255,255,255,.9);
+    font-size:14px;
+  }
+
+  .wrap{
+    max-width:800px;
+    margin:0 auto;
+    padding:40px 24px 80px;
+  }
+
+  .updated{
+    color:var(--text-tertiary);
+    font-size:13px;
+    margin:0 0 32px;
+  }
+
+  section{margin-bottom:32px;}
+  h2{
+    font-size:16px;
+    margin:0 0 10px;
+  }
+  p, li{
+    color:var(--text-secondary);
+    font-size:14.5px;
+  }
+  ul{margin:0;padding-left:20px;}
+  li{margin-bottom:6px;}
+  li:last-child{margin-bottom:0;}
+
+  .card{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:var(--radius-lg);
+    padding:16px 20px;
+  }
+
+  footer{
+    max-width:800px;
+    margin:0 auto;
+    padding:0 24px 32px;
+    color:var(--text-tertiary);
+    font-size:12px;
+    text-align:center;
+  }
+  footer a{color:var(--text-tertiary);text-decoration:underline;}
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>Terms &amp; Privacy</h1>
+        <p>Applies to all Gymcord and Gymcord Fantasy tools.</p>
+      </div>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">🌙</button>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <p class="updated">Last updated July 31, 2026</p>
+
+    <section>
+      <h2>What this covers</h2>
+      <p>This page covers the Gymcord home page, Host Setup Checklist, League Rules Wizard, Fantasy Slot Machine, Gymnastics Event Calendar, and the Gymcord Fantasy web app — all built and run by volunteers for the Gymcord Discord community.</p>
+    </section>
+
+    <section>
+      <h2>Not affiliated with the NCAA</h2>
+      <p>Gymcord and Gymcord Fantasy are unofficial, fan-run projects. We are not affiliated with, endorsed by, or sponsored by the NCAA, any college or university, any athletic conference, or any gymnast. Gymnast names and meet results are used for fantasy scoring and informational purposes only.</p>
+    </section>
+
+    <section>
+      <h2>No warranty</h2>
+      <p>These tools are provided as-is, free of charge, by volunteers in their spare time. Meet dates, scores, and standings may be delayed, incomplete, or wrong — always check the official source for anything that matters. We're not liable for any loss or damage from using these tools.</p>
+    </section>
+
+    <section>
+      <h2>What data we collect</h2>
+      <div class="card">
+        <p style="margin-top:0"><strong>Home page, Host Setup Checklist, League Rules Wizard, Slot Machine, Event Calendar:</strong> these don't have accounts and don't collect any personal data. Standard hosting logs apply from GitHub Pages, which hosts these sites — see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>.</p>
+        <p style="margin-bottom:0"><strong>Gymcord Fantasy web app:</strong> signing in uses Discord OAuth (via Supabase). We receive your Discord username/display name and store a display name, your league memberships, drafted rosters, and lineups. If you submit feedback in the app, we store the message and the page you sent it from. We never see your Discord password.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>How we use it</h2>
+      <p>Only to run the fantasy game: identifying your account, showing your rosters and leagues to you and your league, and following up on feedback. We don't sell your data or share it with advertisers. It's shared only with the service providers that run the app (Discord, for sign-in, and Supabase, for hosting the database) as needed to make it work.</p>
+    </section>
+
+    <section>
+      <h2>Questions or data requests</h2>
+      <p>Message an admin in the Gymcord Discord server if you have questions, want your Gymcord Fantasy data deleted, or spot something that needs fixing on one of these pages.</p>
+    </section>
+
+    <section>
+      <h2>Changes</h2>
+      <p>This is a small community project, so these terms may change as the tools change. Check back here for the current version — we won't email you about updates.</p>
+    </section>
+  </div>
+
+  <footer>Made with &lt;3 by Gymcord &middot; v1.0 &middot; <a href="index.html">Back to Gymcord Resources</a></footer>
+
+<script>
+  const themeToggle = document.getElementById("themeToggle");
+  function applyTheme(theme){
+    document.documentElement.setAttribute("data-theme", theme);
+    themeToggle.textContent = theme === "light" ? "☀️" : "🌙";
+    localStorage.setItem("gymcordTermsTheme", theme);
+  }
+  const savedTheme = localStorage.getItem("gymcordTermsTheme")
+    || (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+  applyTheme(savedTheme);
+  themeToggle.addEventListener("click", () => {
+    const current = document.documentElement.getAttribute("data-theme");
+    applyTheme(current === "light" ? "dark" : "light");
+  });
+</script>
+</body>
+</html>
