@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/ds-bundle.css">
 <style>
   :root{
     --bg:#0A0E14;
@@ -52,41 +53,20 @@
   }
   a{color:var(--accent);}
 
-  .hero{
-    background:linear-gradient(100deg,#c026d3 0%,#8b5cf6 35%,#64748b 55%,#22c55e 100%);
-    padding:28px 24px;
-  }
-  .hero-inner{
+  .page-intro{
     max-width:800px;
     margin:0 auto;
-    display:flex;
-    align-items:center;
-    gap:14px;
+    padding:28px 24px 0;
   }
-  .theme-toggle{
-    margin-left:auto;
-    width:44px;height:44px;
-    border-radius:12px;
-    background:rgba(10,14,20,0.55);
-    border:1px solid rgba(255,255,255,0.25);
-    display:flex;align-items:center;justify-content:center;
-    font-size:20px;
-    cursor:pointer;
-    flex-shrink:0;
-    transition:background-color .2s ease,transform .1s ease;
-  }
-  .theme-toggle:hover{background:rgba(10,14,20,0.75);}
-  .theme-toggle:active{transform:scale(0.94);}
-  .hero h1{
+  .page-intro h1{
     margin:0;
     font-size:22px;
     letter-spacing:.2px;
-    color:#fff;
-    text-shadow:0 1px 4px rgba(0,0,0,.35);
+    color:var(--text);
   }
-  .hero p{
-    margin:2px 0 0;
-    color:rgba(255,255,255,.9);
+  .page-intro p{
+    margin:6px 0 0;
+    color:var(--text-secondary);
     font-size:14px;
   }
 
@@ -134,14 +114,11 @@
 </style>
 </head>
 <body>
-  <div class="hero">
-    <div class="hero-inner">
-      <div>
-        <h1>Terms &amp; Privacy</h1>
-        <p>Applies to all Gymcord and Gymcord Fantasy tools.</p>
-      </div>
-      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">🌙</button>
-    </div>
+  <div id="page-header"></div>
+
+  <div class="page-intro">
+    <h1>Terms &amp; Privacy</h1>
+    <p>Applies to all Gymcord and Gymcord Fantasy tools.</p>
   </div>
 
   <div class="wrap">
@@ -186,22 +163,32 @@
     </section>
   </div>
 
-  <footer>Made with &lt;3 by Gymcord &middot; v1.1 &middot; <a href="index.html">Back to Gymcord Resources</a></footer>
+  <footer>Made with &lt;3 by Gymcord &middot; v1.2 &middot; <a href="index.html">Back to Gymcord Resources</a></footer>
 
+<script src="vendor/react.js"></script>
+<script src="vendor/react-dom.js"></script>
+<script src="vendor/ds-bundle.js"></script>
 <script>
-  const themeToggle = document.getElementById("themeToggle");
+(function(){
   function applyTheme(theme){
     document.documentElement.setAttribute("data-theme", theme);
-    themeToggle.textContent = theme === "light" ? "☀️" : "🌙";
     localStorage.setItem("gymcordTermsTheme", theme);
   }
   const savedTheme = localStorage.getItem("gymcordTermsTheme")
     || (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
   applyTheme(savedTheme);
-  themeToggle.addEventListener("click", () => {
-    const current = document.documentElement.getAttribute("data-theme");
-    applyTheme(current === "light" ? "dark" : "light");
-  });
+
+  const h = React.createElement;
+  function PageHeader(){
+    const [theme, setTheme] = React.useState(savedTheme);
+    function handleThemeToggle(next){
+      setTheme(next);
+      applyTheme(next);
+    }
+    return h(window.GymcordDS.AppHeader, { phase: "standard", theme, onThemeToggle: handleThemeToggle });
+  }
+  ReactDOM.createRoot(document.getElementById("page-header")).render(h(PageHeader));
+})();
 </script>
 </body>
 </html>
