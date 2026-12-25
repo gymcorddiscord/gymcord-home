@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terms &amp; Privacy | Gymcord</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="vendor/ds-bundle.css">
+<style>
+  :root{
+    --bg:#0A0E14;
+    --surface:#1A1F2E;
+    --surface-2:#212736;
+    --border:#2A3142;
+    --text:#FFFFFF;
+    --text-secondary:#A0AEC0;
+    --text-tertiary:#6B7280;
+    --accent:#00D9FF;
+    --accent-dark:#00ACC1;
+    --accent-purple:#8B5CF6;
+    --success:#10B981;
+    --warning:#F59E0B;
+    --error:#EF4444;
+    --radius-sm:8px;
+    --radius-lg:20px;
+  }
+  :root[data-theme="light"]{
+    --bg:#F8F9FA;
+    --surface:#FFFFFF;
+    --surface-2:#F3F4F6;
+    --border:#E5E7EB;
+    --text:#1F2937;
+    --text-secondary:#6B7280;
+    --text-tertiary:#9CA3AF;
+    --accent:#00ACC1;
+    --accent-dark:#0891B2;
+    --accent-purple:#8B5CF6;
+    --success:#10B981;
+    --warning:#F59E0B;
+    --error:#EF4444;
+  }
+  *{box-sizing:border-box;}
+  button{font-family:inherit;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:"M PLUS 1p",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6;
+    transition:background-color .2s ease,color .2s ease;
+  }
+  a{color:var(--accent);}
+
+  .page-intro{
+    max-width:800px;
+    margin:0 auto;
+    padding:28px 24px 0;
+  }
+  .page-intro h1{
+    margin:0;
+    font-size:22px;
+    letter-spacing:.2px;
+    color:var(--text);
+  }
+  .page-intro p{
+    margin:6px 0 0;
+    color:var(--text-secondary);
+    font-size:14px;
+  }
+
+  .wrap{
+    max-width:800px;
+    margin:0 auto;
+    padding:40px 24px 80px;
+  }
+
+  .updated{
+    color:var(--text-tertiary);
+    font-size:13px;
+    margin:0 0 32px;
+  }
+
+  section{margin-bottom:32px;}
+  h2{
+    font-size:16px;
+    margin:0 0 10px;
+  }
+  p, li{
+    color:var(--text-secondary);
+    font-size:14.5px;
+  }
+  ul{margin:0;padding-left:20px;}
+  li{margin-bottom:6px;}
+  li:last-child{margin-bottom:0;}
+
+  .card{
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:var(--radius-lg);
+    padding:16px 20px;
+  }
+
+  footer{
+    max-width:800px;
+    margin:0 auto;
+    padding:0 24px 32px;
+    color:var(--text-tertiary);
+    font-size:12px;
+    text-align:center;
+  }
+  footer a{color:var(--text-tertiary);text-decoration:underline;}
+</style>
+</head>
+<body>
+  <div id="page-header"></div>
+
+  <div class="page-intro">
+    <h1>Terms &amp; Privacy</h1>
+    <p>Applies to all Gymcord and Gymcord Fantasy tools.</p>
+  </div>
+
+  <div class="wrap">
+    <p class="updated">Last updated December 24, 2026</p>
+
+    <section>
+      <h2>What this covers</h2>
+      <p>This page covers the Gymcord home page, Host Setup Checklist, League Rules Wizard, Fantasy Slot Machine, Gymnastics Event Calendar, and the Gymcord Fantasy web app, all built and run by volunteers for the Gymcord Discord community.</p>
+    </section>
+
+    <section>
+      <h2>Not affiliated with the NCAA</h2>
+      <p>Gymcord and Gymcord Fantasy are unofficial, fan-run projects. We are not affiliated with, endorsed by, or sponsored by the NCAA, any college or university, any athletic conference, or any gymnast. Gymnast names and meet results are used for fantasy scoring and informational purposes only.</p>
+    </section>
+
+    <section>
+      <h2>No warranty</h2>
+      <p>These tools are provided as-is, free of charge, by volunteers in their spare time. Meet dates, scores, and standings may be delayed, incomplete, or wrong, so always check the official source for anything that matters. We're not liable for any loss or damage from using these tools.</p>
+    </section>
+
+    <section>
+      <h2>What data we collect</h2>
+      <div class="card">
+        <p style="margin-top:0"><strong>Home page, Host Setup Checklist, League Rules Wizard, Slot Machine, Event Calendar:</strong> these don't have accounts and don't collect any personal data. Standard hosting logs apply from GitHub Pages, which hosts these sites; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>.</p>
+        <p><strong>Gymcord Fantasy web app:</strong> signing in uses Discord OAuth (via Supabase). We receive your Discord username, display name, profile picture and email address. We use them only for your account. We also store your league memberships, draft list, drafted rosters, lineups, and any waiver claims or trade requests you make. We store which tips and one-time messages you've seen, so you don't get them again on another device. In a live draft, we also store each pick, whether autopick is on, and when you were last in the draft room. Players in your league can see your picks and whether you're there. If you submit feedback in the app, we store the message and the page you sent it from. We never see your Discord password.</p>
+        <p style="margin-bottom:0"><strong>Gymcord Fantasy bot on Discord:</strong> a league host can have our bot post their league in the Gymcord Discord server. The post shows the league's details and tags the host. If the host wants one, the bot also makes a private channel for the league. It uses your Discord account ID, which we get when you log in, to let you into that channel, welcome you there, and remove your access if you leave the league. We store the IDs of the people it let in, what the host wrote for the post, the draft time they gave, and when the league was posted. The bot also checks whether your Discord account is in the Gymcord server, because only members can play. It checks when you log in and every few hours after that. We store the answer and when we last checked. The bot doesn't read or save your Discord messages.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>What we save in your browser</h2>
+      <p>We don't use advertising or analytics cookies. We do save a few things in your browser so the sites work and remember your choices.</p>
+      <div class="card">
+        <p style="margin-top:0"><strong>Needed for Gymcord Fantasy to work</strong></p>
+        <ul>
+          <li>Your login, so you stay signed in.</li>
+          <li>A league invite code or league number, if you open a league link before logging in. We delete it once it's used.</li>
+          <li>That you opened Gymnast stats, if you do that before logging in. We delete it once you're logged in.</li>
+          <li>Supabase, which runs our login and database, may set a short-lived security cookie that helps block bots.</li>
+        </ul>
+        <p><strong>Remembers your choices</strong></p>
+        <ul>
+          <li>Light or dark theme, on every Gymcord site.</li>
+          <li>In Gymcord Fantasy: the last league you opened, the stat you picked on Lineups, whether trend lines show on Lineups, the stats you picked on Gymnast stats, the gymnasts you marked as taken there, whether you muted the live draft sound, a practice draft in progress, so you can come back to it, and which tips, one-time messages and celebrations you've seen.</li>
+          <li>In the Host Setup Checklist: the steps you've ticked off.</li>
+        </ul>
+      </div>
+      <p>We don't use any of this to track you. If you don't want it saved, clear or block site data for gymcorddiscord.github.io in your browser settings. Clearing it logs you out and resets your choices.</p>
+      <p>You log in on Discord's site, which has its own cookies and privacy policy. When you're signed in to Gymcord Fantasy, your profile picture loads from Discord, so Discord receives your IP address and may set its own cookies.</p>
+    </section>
+
+    <section>
+      <h2>How we use it</h2>
+      <p>Only to run the fantasy game: identifying your account, showing your rosters and leagues to you and your league, and following up on feedback. We don't sell your data or share it with advertisers. It's shared only with the service providers that run the app (Discord, for sign-in and league posts and channels, and Supabase, for hosting the database) as needed to make it work.</p>
+    </section>
+
+    <section>
+      <h2>Questions or data requests</h2>
+      <p>Message an admin in the Gymcord Discord server if you have questions, want your Gymcord Fantasy data deleted, or spot something that needs fixing on one of these pages.</p>
+    </section>
+
+    <section>
+      <h2>Changes</h2>
+      <p>This is a small community project, so these terms may change as the tools change. Check back here for the current version, since we won't email you about updates.</p>
+    </section>
+  </div>
+
+  <footer>Made with &lt;3 by Gymcord &middot; v1.14 &middot; <a href="index.html">Back to Gymcord Resources</a></footer>
+
+<script src="vendor/react.js"></script>
+<script src="vendor/react-dom.js"></script>
+<script src="vendor/ds-bundle.js"></script>
+<script>
+(function(){
+  function applyTheme(theme){
+    document.documentElement.setAttribute("data-theme", theme);
+    localStorage.setItem("gymcordTermsTheme", theme);
+  }
+  const savedTheme = localStorage.getItem("gymcordTermsTheme")
+    || (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+  applyTheme(savedTheme);
+
+  const h = React.createElement;
+  function PageHeader(){
+    const [theme, setTheme] = React.useState(savedTheme);
+    function handleThemeToggle(next){
+      setTheme(next);
+      applyTheme(next);
+    }
+    return h(window.GymcordDS.AppHeader, { phase: "standard", theme, onThemeToggle: handleThemeToggle });
+  }
+  ReactDOM.createRoot(document.getElementById("page-header")).render(h(PageHeader));
+})();
+</script>
+</body>
+</html>
